@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="bgGrad" x1="12" y1="10" x2="98" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDFB"/>
+      <stop offset="55%" stop-color="#FFF7FA"/>
+      <stop offset="100%" stop-color="#FCEEF5"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="38" y1="30" x2="75" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFC400"/>
+      <stop offset="55%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#F56C00"/>
+    </linearGradient>
+    <linearGradient id="magentaGrad" x1="38" y1="78" x2="75" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A0E60"/>
+      <stop offset="55%" stop-color="#D81B60"/>
+      <stop offset="100%" stop-color="#F42C7A"/>
+    </linearGradient>
+    <linearGradient id="apexGrad" x1="66" y1="48" x2="78" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5252"/>
+      <stop offset="100%" stop-color="#C51162"/>
+    </linearGradient>
+    <linearGradient id="plumGrad" x1="38.7" y1="45.6" x2="38.7" y2="62.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8E24AA"/>
+      <stop offset="100%" stop-color="#C2185B"/>
+    </linearGradient>
+    <clipPath id="squircleClip">
+      <rect x="6" y="6" width="96" height="96" rx="24" ry="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#squircleClip)">
+    <rect x="0" y="0" width="108" height="108" fill="url(#bgGrad)"/>
+    <!-- Scale foreground slightly (1.28x around center 54,54) to match Android's 72/108 adaptive crop inside the 96x96 squircle -->
+    <g transform="translate(54, 54) scale(1.30) translate(-54, -54)">
+      <path d="M45.85,30.16 L75.35,48.66 A6.3,6.3 0 1,1 68.65,59.34 L39.15,40.84 A6.3,6.3 0 1,1 45.85,30.16 Z" fill="url(#amberGrad)"/>
+      <path d="M39.15,67.16 L68.65,48.66 A6.3,6.3 0 1,1 75.35,59.34 L45.85,77.84 A6.3,6.3 0 1,1 39.15,67.16 Z" fill="url(#magentaGrad)"/>
+      <path d="M72.0,47.7 a6.3,6.3 0 1,1 0,12.6 a6.3,6.3 0 1,1 0,-12.6 Z" fill="url(#apexGrad)" opacity="0.90"/>
+      <path d="M38.7,45.6 A5.5,5.5 0 0,1 44.2,51.1 L44.2,56.9 A5.5,5.5 0 0,1 33.2,56.9 L33.2,51.1 A5.5,5.5 0 0,1 38.7,45.6 Z" fill="url(#plumGrad)"/>
+    </g>
+  </g>
+
+  <!-- Subtle hairline border so the light squircle stays crisp on GitHub Light Mode too -->
+  <rect x="6.5" y="6.5" width="95" height="95" rx="23.5" ry="23.5" fill="none" stroke="#9A0E60" stroke-opacity="0.14" stroke-width="1"/>
+</svg>

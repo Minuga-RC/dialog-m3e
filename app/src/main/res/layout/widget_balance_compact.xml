@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Compact short Balance Widget (2x1 / 3x1 / 4x1) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_primary_hero"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="14dp"
+    android:paddingTop="10dp"
+    android:paddingEnd="12dp"
+    android:paddingBottom="10dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_conn_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:alpha="0.86"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Dialog · Balance"
+            android:textColor="@color/widget_on_primary_container"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_balance_value"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:autoSizeMaxTextSize="24sp"
+            android:autoSizeMinTextSize="15sp"
+            android:autoSizeTextType="uniform"
+            android:fontFeatureSettings="tnum"
+            android:maxLines="1"
+            android:text="Rs. 150.00"
+            android:textColor="@color/widget_on_primary_container"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_balance_sub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:alpha="0.80"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Valid till Nov 2027"
+            android:textColor="@color/widget_on_primary_container"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btn_reload"
+        android:layout_width="wrap_content"
+        android:layout_height="34dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/widget_pill_cta"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingStart="11dp"
+        android:paddingEnd="12dp">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:contentDescription="Reload"
+            android:src="@drawable/ic_widget_bolt" />
+
+        <TextView
+            android:id="@+id/tv_reload_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:maxLines="1"
+            android:text="Reload"
+            android:textColor="@color/widget_cta_fg"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/btn_refresh"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="6dp"
+        android:background="@drawable/widget_pill_cta"
+        android:contentDescription="Refresh"
+        android:padding="7dp"
+        android:src="@drawable/ic_widget_refresh" />
+</LinearLayout>

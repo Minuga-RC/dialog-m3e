@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dialog M3E</string>
+    <string name="widget_data_label">Dialog Data</string>
+    <string name="widget_data_desc">Scrollable active data packs and total quota with one-tap refresh</string>
+    <string name="widget_balance_label">Dialog Balance</string>
+    <string name="widget_balance_desc">Prepaid balance or postpaid bill with one-tap Reload / Pay Bill</string>
+    <string name="widget_voice_sms_label">Dialog Voice &amp; SMS</string>
+    <string name="widget_voice_sms_desc">Live active Voice minutes and SMS quotas at a glance</string>
+    <string name="widget_overview_label">Dialog Overview</string>
+    <string name="widget_overview_desc">All-in-one 4-tile Bento dashboard for Balance, Data, Voice, and SMS</string>
+    <string name="widget_offers_label">Dialog Offers</string>
+    <string name="widget_offers_desc">Scrollable personalized My Offers list with prices and savings</string>
+    <string name="qs_tile_data_label">Dialog Data</string>
+</resources>

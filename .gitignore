@@ -1,0 +1,40 @@
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.hprof
+
+# Local SDK, secrets, and signing materials (NEVER commit)
+local.properties
+keystore.properties
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Compiled Android packages
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Session exports, logs, and network captures
+*.jsonl
+*.har
+*.log
+*session*.json
+*token*.json
+*token*.txt
+
+# IDE & OS artifacts
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
